@@ -39,6 +39,9 @@ Sarshri-square-one
 
 - **project_code.py:** Experimental development file used throughout the project. It contains various approaches, feature engineering experiments, model architectures, hyperparameter configurations, and ensemble experiments. It served as an experimental workspace rather than the final submission pipeline.
 
+- **elo.ipynb:** Another Experimental file used to test and train lightgbm models and xgboost models. Also used for analysis of features and error.
+
+
 - **submission.csv:** Final predictions for White and Black players in the required Kaggle submission format.
 
 - **requirements.txt:** Python dependencies needed to reproduce the project.
